@@ -18,8 +18,7 @@
 
 ---
 
-CReM studies how stem cells acquire, maintain and lose identity, with a focus on
-iPSC-derived lung, blood, liver and endoderm lineages. The **Bioinformatics Core**
+CReM studies various aspects of developmental biology, stem cells, regeneration and injury, cell lineage specification and disease modeling with a major focus on induced Pluripotent Stem Cells or iPSCs. The **Bioinformatics Core**
 supports that work with single-cell and bulk transcriptomics, multiome, spatial
 transcriptomics and epigenomics analysis.
 
